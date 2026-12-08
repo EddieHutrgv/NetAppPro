@@ -10,7 +10,7 @@ A small "home network" built on one Linux machine. A VLAN-aware bridge acts as t
 
 Each "device" is a Linux network namespace, so the whole lab runs inside a single Ubuntu VM. A live dashboard shows every connection the firewall allows or blocks.
 
-**Demo video:** VIDEO-LINK-HERE
+**Demo video:** submitted with the course report.
 
 ## How it works
 
